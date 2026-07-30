@@ -139,14 +139,6 @@ mini_soc/
 
 ---
 
-## Contributors
-
-- **M. Madhumitha** - Lead RTL Design & SoC Integration Engineer
-- **M. V. Sri Harsha** - Design Verification & Testbench Engineer
-- **M. Revathi** - Synthesis & Architecture Optimization Specialist
-
----
-
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
